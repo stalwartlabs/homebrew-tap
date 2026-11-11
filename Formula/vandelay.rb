@@ -1,25 +1,25 @@
 class Vandelay < Formula
   desc "JMAP account migration utility"
   homepage "https://github.com/stalwartlabs/vandelay"
-  version "1.0.15"
+  version "1.0.16"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.15/vandelay-aarch64-apple-darwin.tar.gz"
-      sha256 "8b10df974a7373ec7d042d29664401041b442744fd2dbdeaca4affb860c269ce"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.16/vandelay-aarch64-apple-darwin.tar.gz"
+      sha256 "fc77b19475913db177ed8b05402d449d9b00d9709823f5b9bc80982f08a96d85"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.15/vandelay-x86_64-apple-darwin.tar.gz"
-      sha256 "10651f8cc0845857b3c252e44769c80e0d712fa5602efca465139bec6069e30b"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.16/vandelay-x86_64-apple-darwin.tar.gz"
+      sha256 "1dff741d830c965f2c13d98b9eb597fef1bda148d190cd1547958f790f958045"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.15/vandelay-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bdc22bcecdbf938513ae7b43dc0a2bb860600cbb92e122e7912ba087931149c0"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.16/vandelay-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe80442967645d07b82abb8d66da648e673852b16d8a156501f69c71c4a6f23f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.15/vandelay-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e019a86d1feda1b34847f2771f9720c3bf10e160aa3f0a8911c1e23a3fea0892"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.0.16/vandelay-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4c2d2f3522cba5c492eda6e29e3c4165322873f15e751f37ee6c588ad506e4a9"
     end
   end
   license any_of: ["Apache-2.0", "MIT"]
