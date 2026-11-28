@@ -1,28 +1,28 @@
 class Vandelay < Formula
   desc "JMAP account migration utility"
   homepage "https://github.com/stalwartlabs/vandelay"
-  version "1.1.0"
+  version "2.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.1.0/vandelay-aarch64-apple-darwin.tar.gz"
-      sha256 "d65831c9e7df5d50848a4d5a770fa5bb1253498f1d1bfd69d68c4643207e2f1d"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v2.0.0/vandelay-aarch64-apple-darwin.tar.gz"
+      sha256 "21876dc8d6a12478e45726501e7544ec0e1f38bf925ab2f50375809e788fd5d4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.1.0/vandelay-x86_64-apple-darwin.tar.gz"
-      sha256 "f81bd76d51b3877c318e101a61fe6f1c4c05dfb39095eb91c092cbad9e5d5829"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v2.0.0/vandelay-x86_64-apple-darwin.tar.gz"
+      sha256 "e4187b51efc25e363824c174e0243cc585f1750756f4d4fcc86252114f91f8b9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.1.0/vandelay-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "75d8ca2867ce17a8a88670f21923230af2ea51d15f05bcf7133114c87f575a3d"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v2.0.0/vandelay-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7a922966cb058e579b83c14b30588620d9168c03e144b08764a445e3808d6bbf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/vandelay/releases/download/v1.1.0/vandelay-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e1a7bd667d11142c7071232099c749e7fd84f46fa50d8b2a71f0de0fe5b79746"
+      url "https://github.com/stalwartlabs/vandelay/releases/download/v2.0.0/vandelay-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2905a241ce554c9d6c53ab5e852a8309010e607c0468b4bf604e7feb3b737768"
     end
   end
-  license any_of: ["Apache-2.0", "MIT"]
+  license any_of: ["AGPL-3.0-only", "LicenseRef-SEL"]
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":                   {},
