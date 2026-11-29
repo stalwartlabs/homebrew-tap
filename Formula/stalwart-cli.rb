@@ -1,25 +1,25 @@
 class StalwartCli < Formula
   desc "Stalwart CLI"
   homepage "https://github.com/stalwartlabs/cli"
-  version "2.0.0"
+  version "2.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.0/stalwart-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f190697e04460d5d4ce118d70f5b22341e543710468f3aa6e59fb3219a2923a3"
+      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.1/stalwart-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "530ba63f6e9532ae5753915bf6e8d2aff596871da3b50ba22560c1f77fdfb78d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.0/stalwart-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "5eb619cc7bfdf4f01f583830a4c42161440722972565bef7d89352ed172fcc0e"
+      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.1/stalwart-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "ae415218c7f2f14e33219f7bc7eb5183bc45df910452b4e3a8952c1a1e4ffee6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.0/stalwart-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "884970690cf09b0d73303ab85663bdfb460782d0b984386c882600902b7bc02d"
+      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.1/stalwart-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2d62c7752d6a0ede6d64d5b302cd7e245b95cb6a94f3c93125f791952dd0a2a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.0/stalwart-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1cd3da6a9d7c0153a660346314e09d6e0536ab9b0440bf123a56d16d680926d2"
+      url "https://github.com/stalwartlabs/cli/releases/download/v2.0.1/stalwart-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e2a4eaaeeedda22333fb971cc3f98a41743aa1946fbfefd2f23c4e37fccc81de"
     end
   end
   license any_of: ["AGPL-3.0-only", "LicenseRef-SEL"]
